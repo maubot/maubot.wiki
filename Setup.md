@@ -13,7 +13,8 @@
 6. The management interface should now be available at `http://localhost:29316/_matrix/maubot` or whatever you configured.
 
 ### Upgrading
-1. Run the install command again (install step #2)
+1. Run the install command again (install step #2).
+2. Restart maubot.
 
 ## Development setup
 0. Clone the repository.
@@ -30,4 +31,5 @@
 
 ### Upgrading
 1. Pull changes from Git.
-2. Update dependencies with `pip install --upgrade -r requirements.txt`
+2. Update dependencies with `pip install --upgrade -r requirements.txt`.
+3. Restart maubot.
