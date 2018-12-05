@@ -1,5 +1,6 @@
 ## Requirements
 * Python 3.6 or higher with `pip` and `virtualenv`
+* (For dev setup) [Node.js](https://nodejs.org/) and [Yarn](https://yarnpkg.com/en/docs/install)
 
 ## Production setup
 0. Create a directory (`mkdir maubot`) and enter it (`cd maubot`).
@@ -23,11 +24,11 @@
    2. Activate with `source .venv/bin/activate`
 2. Install dependencies with `pip install -r requirements.txt`
 3. Build the frontend
-   0. Install [Node.js](https://nodejs.org/en/) and yarn (`npm install --global yarn`)
    1. `cd maubot/management/frontend`
    2. Install dependencies with `yarn`
-   3. Build with `yarn build`
-4. Continue from step 3 of the production setup
+   4. Build with `yarn build`
+4. _Optional:_ Configure [debug file open](https://github.com/maubot/maubot/blob/master/maubot/management/api/spec.md#debug-file-open) so that you can open files in your IDE by clicking on stack trace lines in the frontend log viewer
+5. Continue from step 3 of the production setup
 
 ### Upgrading
 1. Pull changes from Git.
