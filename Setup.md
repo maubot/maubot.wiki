@@ -2,7 +2,7 @@
 * Python 3.6 or higher with `pip` and `virtualenv`
 
 ## Production setup
-0. Create a directory (`mkdir maubot`).
+0. Create a directory (`mkdir maubot`) and enter it (`cd maubot`).
 1. Set up a virtual environment.
    1. Create with `virtualenv -p /usr/bin/python3 .`
    2. Activate with `source ./bin/activate`
