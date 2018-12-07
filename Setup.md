@@ -3,15 +3,15 @@
 * (For dev setup) [Node.js](https://nodejs.org/) and [Yarn](https://yarnpkg.com/en/docs/install)
 
 ## Production setup
-0. Create a directory (`mkdir maubot`) and enter it (`cd maubot`). **Do not clone the repository.** If you want to use a specific version from git rather than PyPI, either use the git repo URL instead of `maubot` in `pip install`, or use the development setup instructions.
-1. Set up a virtual environment.
+1. Create a directory (`mkdir maubot`) and enter it (`cd maubot`). **Do not clone the repository.** If you want to use a specific version from git rather than PyPI, either use the git repo URL instead of `maubot` in `pip install`, or use the development setup instructions.
+2. Set up a virtual environment.
    1. Create with `virtualenv -p /usr/bin/python3 .`
    2. Activate with `source ./bin/activate`
-2. Install with `pip install --upgrade maubot`
-3. Copy `example-config.yaml` to `config.yaml` and update to your liking.
-4. Create the log directory and all directories used in `plugin_directories` (usually `mkdir plugins trash logs`)
-5. Start with `python -m maubot`.
-6. The management interface should now be available at `http://localhost:29316/_matrix/maubot` or whatever you configured.
+3. Install with `pip install --upgrade maubot`
+4. Copy `example-config.yaml` to `config.yaml` and update to your liking.
+5. Create the log directory and all directories used in `plugin_directories` (usually `mkdir plugins trash logs`)
+6. Start with `python -m maubot`.
+7. The management interface should now be available at `http://localhost:29316/_matrix/maubot` or whatever you configured.
 
 ### Upgrading
 1. Run the install command again (install step #2).
@@ -28,7 +28,7 @@
    2. Install dependencies with `yarn`
    4. Build with `yarn build`
 4. _Optional:_ Configure [debug file open](https://github.com/maubot/maubot/blob/master/maubot/management/api/spec.md#debug-file-open) so that you can open files in your IDE by clicking on stack trace lines in the frontend log viewer
-5. Continue from step 3 of the production setup
+5. Continue from step 4 of the production setup
 
 ### Upgrading
 1. Pull changes from Git.
