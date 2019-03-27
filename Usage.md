@@ -52,4 +52,4 @@ and point the browser to `http://localhost:29316/_matrix/maubot/#/login`
 
 After login, it is possible to create a new bot instance (clicking the + Instances button) via the screen like the one below
 
-<img src="./img/screenshot_new_instance.png">
+<img src="https://github.com/fgadaleta/maubot/blob/master/img/screenshot_new_instance.png">
