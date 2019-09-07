@@ -54,4 +54,4 @@ After login, it is possible to create a new bot instance (clicking the + Instanc
 
 <img src="https://github.com/fgadaleta/maubot/blob/master/img/screenshot_new_instance.png">
 
-<img src="https://github.com/killua-eu/maubot/blob/master/img/mcb.png">
+<img src="https://github.com/killua-eu/maubot/blob/master/img/mbc.png">
