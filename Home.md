@@ -7,3 +7,6 @@ Matrix room: [#maubot:maunium.net](https://matrix.to/#/#maubot:maunium.net)
 ### Setup
 * [Setup](https://github.com/maubot/maubot/wiki/Setup)
 * [Docker](https://github.com/maubot/maubot/wiki/Setup-with-Docker)
+
+### Usage
+* [Usage](https://github.com/maubot/maubot/wiki/Usage)
