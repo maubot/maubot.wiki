@@ -1,5 +1,5 @@
 ## Requirements
-* Python 3.6 or higher with `pip` and `virtualenv`
+* Python 3.6 or higher with `pip` and `virtualenv`. Python 3.7 or higher is recommended.
 * (For dev setup) [Node.js](https://nodejs.org/) and [Yarn](https://yarnpkg.com/en/docs/install)
 
 ## Production setup
