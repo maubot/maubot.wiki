@@ -12,7 +12,8 @@
    **N.B.** If you created a virtualenv in a different directory than `.` (e.g. in `.venv`), you must manually copy `example-config.yaml` from the virtualenv directory to the directory you're running maubot in (or provide the path to the example config when starting maubot). Maubot will not function without access to the example config, as it is used for keeping your config file up to date.
 5. Create the log directory and all directories used in `plugin_directories` (usually `mkdir plugins trash logs`)
 6. Start with `python -m maubot`.
-7. The management interface should now be available at `http://localhost:29316/_matrix/maubot` or whatever you configured.
+7. Create the database with `alembic upgrade head`. If you have a custom config path, use `alembic -x config=/path/to/config.yaml upgrade head`.
+8. The management interface should now be available at `http://localhost:29316/_matrix/maubot` or whatever you configured.
 
 ### Upgrading
 1. Run the install command again (step #3).
