@@ -3,7 +3,7 @@
 * (For dev setup) [Node.js](https://nodejs.org/) and [Yarn](https://yarnpkg.com/en/docs/install)
 
 ## Production setup
-1. Create a directory (`mkdir maubot`) and enter it (`cd maubot`). **Do not clone the repository.** If you want to use a specific version from git rather than PyPI, either use the git repo URL instead of `maubot` in `pip install`, or use the development setup instructions.
+1. Create a directory (`mkdir maubot`) and enter it (`cd maubot`). **Do not clone the repository.** If you want to use a specific version from git rather than PyPI, use the development setup instructions.
 2. Set up a virtual environment.
    1. Create with `virtualenv -p /usr/bin/python3 .`
    2. Activate with `source ./bin/activate`
