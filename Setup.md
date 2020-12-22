@@ -5,7 +5,7 @@
 ## Production setup
 1. Create a directory (`mkdir maubot`) and enter it (`cd maubot`). **Do not clone the repository.** If you want to use a specific version from git rather than PyPI, use the development setup instructions.
 2. Set up a virtual environment.
-   1. Create with `/usr/bin/python3 -m venv .`
+   1. Create with `/usr/bin/python3 -m venv .` (**N.B.** do not use a subdirectory for the virtualenv in the production setup)
    2. Activate with `source ./bin/activate`
 3. Install with `pip install --upgrade maubot`
 4. Copy `example-config.yaml` to `config.yaml` and update to your liking.  
