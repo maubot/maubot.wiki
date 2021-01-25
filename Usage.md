@@ -74,6 +74,8 @@ The binary interface will look something like this:
 
 NOTE: `mbc auth` requires you to have the server in the maubot config registration secret section
 
+If you have a Matrix account already created, you can also use `mbc auth` without the `--register` command to simply log in as that account and generate a session token. This method makes it possible to use accounts on a homeserver which you do not control, or otherwise do not have access to the shared registration secret (e.g. a matrix.org account).
+
 #### Adding a (bot) instance
 
 Finally, in the instance view, create an instance. Choose a client and a plugin via the screen like the one below:
@@ -84,6 +86,6 @@ Finally, in the instance view, create an instance. Choose a client and a plugin 
 
 In order for Maubot to work in encrypted rooms, take note of the `device_id` returned by logging in with `mbc auth`. You can also fetch the `device_id` for an existing session through use of the matrix APIs, which are outside the scope of this document. The `device_id` must match the session that Maubot is using, otherwise the bot will not work properly in encrypted rooms.
 
-Within your Maubot database, set the `device_id` value in the `client` table to the appropriate `device_id` for the respective bot client. Your Maubot should now be able to send and receive encryption keys!
+Within your Maubot database, set the `device_id` value in the `client` table to the appropriate `device_id` for the respective bot client. Your Maubot should now be able to send and receive encryption keys! If you're still having trouble, it is probably worth restarting Maubot to pick up the changes.
 
-NOTE: In encrypted rooms, Maubot may have issues keeping track of who to share encryption keys with, particularly new members. See https://github.com/maubot/maubot/issues/108 for a workaround until this is resolved.
+_NOTE: In encrypted rooms, Maubot may have issues keeping track of who to share encryption keys with, particularly new members. See https://github.com/maubot/maubot/issues/108 for a workaround until this is resolved._
